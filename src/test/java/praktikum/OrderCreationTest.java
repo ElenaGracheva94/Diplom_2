@@ -94,6 +94,6 @@ public class OrderCreationTest {
         Ingredients ingredients = new Ingredients(List.of("invalid_hash"));
 
         orderClient.createOrder(ingredients, accessToken)
-                .then().assertThat().statusCode(SC_BAD_REQUEST);
+                .then().assertThat().statusCode(SC_BAD_REQUEST); // Сервер возвращает 400, поэтому проверяем 400
     }
 }
